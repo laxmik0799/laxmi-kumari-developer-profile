@@ -6,7 +6,7 @@
 
 <a href="https://github.com/laxmik0799"><img src="https://img.shields.io/badge/GitHub-laxmik0799-0b1024?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/laxmi-kumari-a00817258/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b1024?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn" /></a>
-<a href="laxmikumari0799@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0b1024?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="laxmikumari0799@gmail.com" /></a>
+<a href="mailto:laxmikumari0799@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0b1024?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email" /></a>
 
 <sub><code>LAXMI.EXE</code> — Building Beyond Boundaries</sub>
 
@@ -205,8 +205,8 @@ Automates mapping, validation, discrepancy identification and Transformational D
 | Platform | Link |
 |---|---|
 | <img src="https://img.shields.io/badge/-GitHub-0b1024?style=flat-square&logo=github&logoColor=white" alt="" /> | [github.com/laxmik0799](https://github.com/laxmik0799) |
-| <img src="https://img.shields.io/badge/-LinkedIn-0b1024?style=flat-square&logo=linkedin&logoColor=22d3ee" alt="" /> | [linkedin.com/in/your-linkedin-handle](https://www.linkedin.com/in/your-linkedin-handle) |
-| <img src="https://img.shields.io/badge/-Email-0b1024?style=flat-square&logo=gmail&logoColor=a78bfa" alt="" /> | [your.email@example.com](mailto:your.email@example.com) |
+| <img src="https://img.shields.io/badge/-LinkedIn-0b1024?style=flat-square&logo=linkedin&logoColor=22d3ee" alt="" /> | [linkedin.com/in/laxmi-kumari-a00817258](https://www.linkedin.com/in/laxmi-kumari-a00817258/) |
+| <img src="https://img.shields.io/badge/-Email-0b1024?style=flat-square&logo=gmail&logoColor=a78bfa" alt="" /> | [laxmikumari0799@gmail.com](mailto:laxmikumari0799@gmail.com) |
 
 <br />
 
