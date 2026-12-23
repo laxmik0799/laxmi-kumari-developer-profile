@@ -6,7 +6,7 @@
 
 <a href="https://github.com/laxmik0799"><img src="https://img.shields.io/badge/GitHub-laxmik0799-0b1024?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/laxmi-kumari-a00817258/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b1024?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn" /></a>
-<a href="laxmikumari0799@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0b1024?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email" /></a>
+<a href="laxmikumari0799@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0b1024?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="laxmikumari0799@gmail.com" /></a>
 
 <sub><code>LAXMI.EXE</code> — Building Beyond Boundaries</sub>
 
